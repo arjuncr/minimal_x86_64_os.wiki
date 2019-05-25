@@ -1,0 +1,3 @@
+Welcome to the light-os-buildtools wiki!
+
+Use the provided script to create iso image and test using virtual box or qemu ...
