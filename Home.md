@@ -2,7 +2,7 @@ Welcome to the light-os-buildtools wiki!
 
 Use the provided script to create iso image and test using virtual box or qemu ...
 
-use build_linux.sh for building os (x86_64)
+use build_x86_64.sh for building os (x86_64)
 
 For cloning the repo.
 
@@ -15,7 +15,7 @@ git pull
 git submodule update
 
 Buiding os from source: (./build_x86_64.sh)
-
+```
 #################################################################################
 
 ############################Utility to Build X86_64 OS###########################
@@ -48,3 +48,4 @@ Test with Qemu --Run-qemu
 
 ###################################################################################
 
+```
