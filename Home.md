@@ -1,12 +1,10 @@
-Welcome to the light-os-buildtools wiki!
-
-Use the provided script to create iso image and test using virtual box or qemu ...
+Welcome to the minimal x86_64 os wiki!
 
 use build_x86_64.sh for building os (x86_64)
 
 For cloning the repo.
 
-git clone --recurse-submodules https://github.com/arjuncr/light-os-x86_64.git
+git clone --recurse-submodules https://github.com/arjuncr/minimal_x86_64_os.git
 
 Update existing repo to latest.
 
@@ -14,15 +12,18 @@ git pull
 
 git submodule update
 
-Buiding os from source: (./build_x86_64.sh)
 ```
-#################################################################################
+Buiding os from source: (./build_x86_64.sh)
 
-############################Utility to Build X86_64 OS###########################
+###################################################################################################
 
-#################################################################################
+###################################Utility-1.5 to Build x86_64 OS##################################
+
+###################################################################################################
 
 Help message --help
+
+Build and create iso: --build-img
 
 Build All: --build-all
 
@@ -46,6 +47,12 @@ Cleaning work dir: --clean-work-dir
 
 Test with Qemu --Run-qemu
 
-###################################################################################
-
+######################################################################################################
 ```
+Build 64 bit:
+
+./build_x86_64.sh --build-img 4 64
+
+Build 32 bit:
+
+./build_x86_64.sh --build-img 4 32
